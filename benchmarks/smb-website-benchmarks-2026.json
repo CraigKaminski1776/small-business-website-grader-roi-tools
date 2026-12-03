@@ -1,0 +1,9 @@
+{
+  "study": "2026 U.S. Small Business Website Speed, AI Schema & Conversion Benchmark Study",
+  "publisherUrl": "https://websitedesignstudio.us",
+  "reportUrl": "https://websitedesignstudio.us/research/small-business-website-benchmarks-2026",
+  "sampleSize": 512,
+  "missingJsonLdPct": 78.4,
+  "medianDiyMobileLoadSec": 4.9,
+  "estimatorConversionLift": "2.6x"
+}
